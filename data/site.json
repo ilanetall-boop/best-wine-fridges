@@ -990,6 +990,16 @@
       "minutes": 16,
       "date": "2026-11-29",
       "featured": true
+    },
+    {
+      "slug": "how-to-read-a-wine-fridge-listing-with-no-star-rating",
+      "title": "How to Read a Wine Fridge Listing When There Is No Star Rating",
+      "description": "Nearly every wine fridge on Amazon shows zero stars and zero reviews right now. What to check instead of a rating that was never going to be there.",
+      "category": "Buying advice",
+      "hero": "hero-how-to-read-a-wine-fridge-listing-with-no-star-rating",
+      "minutes": 18,
+      "date": "2026-11-30",
+      "featured": true
     }
   ]
 }
