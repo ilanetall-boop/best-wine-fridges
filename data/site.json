@@ -1010,6 +1010,16 @@
       "minutes": 16,
       "date": "2026-12-01",
       "featured": true
+    },
+    {
+      "slug": "ivation-vs-schmecke-vs-black-and-decker-countertop-wine-coolers-compared",
+      "title": "Ivation vs Schmécké vs BLACK+DECKER: 12-Bottle Countertop Wine Coolers Compared",
+      "description": "A $249 compressor unit against two thermoelectric chillers priced $170 to $220 from the brands that own this exact shelf. Where the cooling technology, not the price tag, actually decides the winner.",
+      "category": "Comparison",
+      "hero": "hero-ivation-vs-schmecke-vs-black-and-decker-countertop-wine-coolers-compared",
+      "minutes": 15,
+      "date": "2026-12-02",
+      "featured": true
     }
   ]
 }
