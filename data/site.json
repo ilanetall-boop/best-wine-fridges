@@ -1030,6 +1030,16 @@
       "minutes": 18,
       "date": "2026-12-03",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-heat-output-does-it-warm-up-a-small-room",
+      "title": "Does a Wine Fridge Heat Up a Room? What the Compressor Actually Exhausts",
+      "description": "Every compressor moves heat somewhere, and in a small closet or a converted nook that somewhere is the air around it. How much warmer a room actually gets, from a 12-bottle unit to a 179-bottle cabinet.",
+      "category": "Guide",
+      "hero": "hero-wine-fridge-heat-output-does-it-warm-up-a-small-room",
+      "minutes": 16,
+      "date": "2026-12-04",
+      "featured": true
     }
   ]
 }
