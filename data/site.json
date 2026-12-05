@@ -1050,6 +1050,16 @@
       "minutes": 16,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-power-outage-backup-power-and-generator-guide",
+      "title": "Wine Fridge Power Outages: Backup Power, Generators and What Actually Protects a Collection",
+      "description": "A generator or a UPS can keep a compressor running through a blackout, but only one of those is worth the money for a wine fridge specifically. The honest math on backup power before you buy either one.",
+      "category": "How-to",
+      "hero": "hero-wine-fridge-power-outage-backup-power-and-generator-guide",
+      "minutes": 14,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
