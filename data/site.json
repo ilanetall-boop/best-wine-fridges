@@ -1060,6 +1060,16 @@
       "minutes": 14,
       "date": "2026-12-06",
       "featured": true
+    },
+    {
+      "slug": "should-you-put-a-wine-fridge-on-a-timer-or-smart-plug",
+      "title": "Should You Put a Wine Fridge on a Timer or Smart Plug?",
+      "description": "Scheduling a compressor to switch off overnight sounds like an easy way to cut the electric bill. It is also the fastest way to shorten its life. What a smart plug is actually safe to automate.",
+      "category": "Guide",
+      "hero": "hero-should-you-put-a-wine-fridge-on-a-timer-or-smart-plug",
+      "minutes": 17,
+      "date": "2026-12-07",
+      "featured": true
     }
   ]
 }
