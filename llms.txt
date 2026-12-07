@@ -24,6 +24,7 @@ Best Wine Fridges helps people choose a wine refrigerator that matches their spa
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [R600a Refrigerant in Wine Fridges: What It Is and Why Nearly Every Listing Mentions It](https://best-wine-fridges.com/wine-fridge-refrigerant-r600a-and-why-it-matters): Almost every modern wine fridge runs on R600a isobutane instead of the refrigerants that came before it — here is what that spec line actually means for safety, efficiency and disposal.
 - [Should You Put a Wine Fridge on a Timer or Smart Plug?](https://best-wine-fridges.com/should-you-put-a-wine-fridge-on-a-timer-or-smart-plug): Scheduling a compressor to switch off overnight sounds like an easy way to cut the electric bill. It is also the fastest way to shorten its life. What a smart plug is actually safe to automate.
 - [Wine Fridge Power Outages: Backup Power, Generators and What Actually Protects a Collection](https://best-wine-fridges.com/wine-fridge-power-outage-backup-power-and-generator-guide): A generator or a UPS can keep a compressor running through a blackout, but only one of those is worth the money for a wine fridge specifically. The honest math on backup power before you buy either one.
 - [How to Store a Wine Fridge You Aren't Using Right Now](https://best-wine-fridges.com/how-to-store-a-wine-fridge-you-arent-using-right-now): Moving out, closing up a vacation home for the season, or retiring a unit you're not ready to sell — switching it off the wrong way leaves mold, odor and a seized compressor. The shutdown sequence that actually protects it.

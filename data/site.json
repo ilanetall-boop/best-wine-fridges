@@ -1070,6 +1070,16 @@
       "minutes": 17,
       "date": "2026-12-07",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-refrigerant-r600a-and-why-it-matters",
+      "title": "R600a Refrigerant in Wine Fridges: What It Is and Why Nearly Every Listing Mentions It",
+      "description": "Almost every modern wine fridge runs on R600a isobutane instead of the refrigerants that came before it — here is what that spec line actually means for safety, efficiency and disposal.",
+      "category": "Guide",
+      "hero": "hero-wine-fridge-refrigerant-r600a-and-why-it-matters",
+      "minutes": 14,
+      "date": "2026-12-08",
+      "featured": true
     }
   ]
 }
