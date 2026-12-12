@@ -1090,6 +1090,16 @@
       "minutes": 18,
       "date": "2026-12-09",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-accessories-worth-buying",
+      "title": "Wine Fridge Accessories Worth Buying (and the Ones That Are not)",
+      "description": "A lock, a hygrometer and a spare shelf solve real problems. A vibration pad and a fragrance diffuser mostly solve problems you did not have.",
+      "category": "Buying advice",
+      "hero": "hero-wine-fridge-accessories-worth-buying",
+      "minutes": 13,
+      "date": "2026-12-13",
+      "featured": true
     }
   ]
 }
