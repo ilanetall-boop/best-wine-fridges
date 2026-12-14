@@ -1100,6 +1100,16 @@
       "minutes": 13,
       "date": "2026-12-13",
       "featured": true
+    },
+    {
+      "slug": "how-to-check-if-your-wine-fridge-has-been-recalled",
+      "title": "How to Check if Your Wine Fridge Has Been Recalled",
+      "description": "A compressor fire recall rarely makes the news. Here is the five-minute routine for checking your model and serial number against the CPSC database, and what to do if it matches.",
+      "category": "How-to",
+      "hero": "hero-how-to-check-if-your-wine-fridge-has-been-recalled",
+      "minutes": 14,
+      "date": "2026-12-14",
+      "featured": true
     }
   ]
 }

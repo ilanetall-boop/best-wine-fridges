@@ -24,6 +24,7 @@ Best Wine Fridges helps people choose a wine refrigerator that matches their spa
 ## Guides
 
 <!--LLMS-GUIDES:START-->
+- [How to Check if Your Wine Fridge Has Been Recalled](https://best-wine-fridges.com/how-to-check-if-your-wine-fridge-has-been-recalled): A compressor fire recall rarely makes the news. Here is the five-minute routine for checking your model and serial number against the CPSC database, and what to do if it matches.
 - [Wine Fridge Accessories Worth Buying (and the Ones That Are not)](https://best-wine-fridges.com/wine-fridge-accessories-worth-buying): A lock, a hygrometer and a spare shelf solve real problems. A vibration pad and a fragrance diffuser mostly solve problems you did not have.
 - [How Long Does a Wine Fridge Compressor Actually Last?](https://best-wine-fridges.com/how-long-does-a-wine-fridge-compressor-last): A wine fridge runs every hour of every day for years without a break — here is the honest expected lifespan, and the three habits that shorten it the most.
 - [R600a Refrigerant in Wine Fridges: What It Is and Why Nearly Every Listing Mentions It](https://best-wine-fridges.com/wine-fridge-refrigerant-r600a-and-why-it-matters): Almost every modern wine fridge runs on R600a isobutane instead of the refrigerants that came before it — here is what that spec line actually means for safety, efficiency and disposal.
