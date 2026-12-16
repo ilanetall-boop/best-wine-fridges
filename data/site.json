@@ -1130,6 +1130,16 @@
       "minutes": 15,
       "date": "2026-12-16",
       "featured": true
+    },
+    {
+      "slug": "does-a-small-wine-fridge-need-a-fan-static-vs-forced-air-cooling",
+      "title": "Does a Small Wine Fridge Need a Fan? Static vs Forced-Air Cooling",
+      "description": "Most cabinets under 50 bottles cool by convection alone, no fan at all. Here is when that is genuinely fine, and the specific situations where it leaves a warm shelf.",
+      "category": "Guide",
+      "hero": "hero-does-a-small-wine-fridge-need-a-fan-static-vs-forced-air-cooling",
+      "minutes": 13,
+      "date": "2026-12-17",
+      "featured": true
     }
   ]
 }
