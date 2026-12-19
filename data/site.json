@@ -1160,6 +1160,16 @@
       "minutes": 15,
       "date": "2026-12-19",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-noise-specs-decibel-rating-vs-marketing-claims",
+      "title": "Wine Fridge Noise Specs: What a Decibel Rating Tells You That 'Quiet' Doesn't",
+      "description": "Almost every listing calls itself quiet. Almost none publish a number. How to read the rare listing that states an actual decibel figure, and what to do with the rest that just use the word.",
+      "category": "Guide",
+      "hero": "hero-wine-fridge-noise-specs-decibel-rating-vs-marketing-claims",
+      "minutes": 15,
+      "date": "2026-12-20",
+      "featured": true
     }
   ]
 }
