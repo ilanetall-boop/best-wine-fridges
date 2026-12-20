@@ -1170,6 +1170,16 @@
       "minutes": 15,
       "date": "2026-12-20",
       "featured": true
+    },
+    {
+      "slug": "wine-fridges-over-150-bottles-when-a-fridge-is-the-wrong-format",
+      "title": "Wine Fridges Over 150 Bottles: When the Format Itself Is the Wrong Choice",
+      "description": "Past a certain capacity, a standalone cabinet stops being the simple answer: floor loading, a dedicated circuit, and delivery logistics start to matter more than which model you pick.",
+      "category": "Honest take",
+      "hero": "hero-wine-fridges-over-150-bottles-when-a-fridge-is-the-wrong-format",
+      "minutes": 16,
+      "date": "2026-12-21",
+      "featured": true
     }
   ]
 }
