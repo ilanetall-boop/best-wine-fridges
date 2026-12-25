@@ -1220,6 +1220,16 @@
       "minutes": 16,
       "date": "2026-12-25",
       "featured": true
+    },
+    {
+      "slug": "best-24-inch-wine-fridges",
+      "title": "The Best 24-Inch Wine Fridges",
+      "description": "Wider than the standard 15-inch opening but still wine-only, not a wine-and-beverage hybrid. The size where capacity jumps without yet needing a full 30-inch run.",
+      "category": "Roundup",
+      "hero": "hero-best-24-inch-wine-fridges",
+      "minutes": 16,
+      "date": "2026-12-26",
+      "featured": true
     }
   ]
 }
