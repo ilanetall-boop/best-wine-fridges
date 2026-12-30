@@ -1270,6 +1270,16 @@
       "minutes": 12,
       "date": "2026-12-30",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-vs-mini-fridge",
+      "title": "Wine Fridge vs. Mini Fridge: Why a Basic Mini Fridge Falls Short for Wine",
+      "description": "A mini fridge looks like the cheaper fix for a dozen bottles. Why the compressor cycling, vibration and lack of humidity control inside one actually work against wine.",
+      "category": "Comparison",
+      "hero": "hero-wine-fridge-vs-mini-fridge",
+      "minutes": 13,
+      "date": "2026-12-31",
+      "featured": true
     }
   ]
 }
