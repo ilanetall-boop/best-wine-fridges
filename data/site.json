@@ -1290,6 +1290,16 @@
       "minutes": 15,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "can-a-wine-fridge-keep-beer-or-soda-cold",
+      "title": "Can a Wine Fridge Keep Beer or Soda Cold? What Actually Changes",
+      "description": "A wine fridge's warmest zone sits well above the temperature a cold beer wants. Why a dedicated wine cabinet is the wrong tool for a six-pack, and when a wine-and-beverage hybrid fixes it.",
+      "category": "Honest take",
+      "hero": "hero-can-a-wine-fridge-keep-beer-or-soda-cold",
+      "minutes": 13,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
