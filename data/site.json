@@ -1280,6 +1280,16 @@
       "minutes": 13,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "wine-fridge-vs-wine-rack-do-you-need-active-cooling",
+      "title": "Wine Fridge vs. Wine Rack: Do You Actually Need Active Cooling?",
+      "description": "A rack costs nothing to run and never hums. What you give up by skipping active cooling, and the point at which it starts to matter.",
+      "category": "Comparison",
+      "hero": "hero-wine-fridge-vs-wine-rack-do-you-need-active-cooling",
+      "minutes": 15,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
